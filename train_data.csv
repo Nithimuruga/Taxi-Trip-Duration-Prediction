@@ -1,0 +1,383 @@
+pickup_location,drop_location,distance_km,time_of_day,trip_duration_minutes,transport_medium
+Karur,Thanthonimalai,4.2,Morning,8,car
+Thanthonimalai,Karur,4.2,Evening,9,bike
+Karur,Karur Railway Station,0.8,Afternoon,3,bike
+Karur Railway Station,Karur,0.8,Morning,3,car
+Karur,Inam Karur,3.6,Evening,7,car
+Inam Karur,Karur,3.6,Morning,9,bike
+Karur,K.Paramathi,22.5,Night,36,car
+K.Paramathi,Karur,22.5,Evening,54,bike
+Karur,Paramathi,20.3,Afternoon,32,car
+Paramathi,Karur,20.3,Morning,49,bike
+Karur,Aravakurichi,28.9,Evening,45,car
+Aravakurichi,Karur,28.9,Night,69,bike
+Karur,Pugalur,15.6,Morning,25,car
+Pugalur,Karur,15.6,Afternoon,38,bike
+Karur,TNPL Pugalur,16.8,Evening,28,car
+TNPL Pugalur,Karur,16.8,Morning,41,bike
+Karur,Kulithalai,29.1,Night,44,car
+Kulithalai,Karur,29.1,Morning,70,bike
+Karur,Krishnarayapuram,22.4,Afternoon,34,car
+Krishnarayapuram,Karur,22.4,Evening,54,bike
+Karur,Vangal,8.2,Morning,15,car
+Vangal,Karur,8.2,Afternoon,20,bike
+Karur,Noyyal,6.5,Evening,12,car
+Noyyal,Karur,6.5,Night,16,bike
+Karur,Pasupathipalayam,5.1,Morning,11,car
+Pasupathipalayam,Karur,5.1,Afternoon,14,bike
+Karur,Manmangalam,9.8,Evening,17,car
+Manmangalam,Karur,9.8,Morning,24,bike
+Karur,Velliyanai,19.3,Night,32,car
+Velliyanai,Karur,19.3,Afternoon,46,bike
+Karur,Uppidamangalam,11.2,Morning,20,car
+Uppidamangalam,Karur,11.2,Evening,27,bike
+Karur,Chinnadharapuram,28.6,Afternoon,44,car
+Chinnadharapuram,Karur,28.6,Night,68,bike
+Karur,Mayanaur,21.3,Morning,35,car
+Mayanaur,Karur,21.3,Evening,50,bike
+Karur,Lalapettai,17.5,Afternoon,29,car
+Lalapettai,Karur,17.5,Morning,42,bike
+Karur,Palayam,16.2,Evening,26,car
+Palayam,Karur,16.2,Night,39,bike
+Karur,Tharagampatti,34.7,Morning,54,car
+Tharagampatti,Karur,34.7,Afternoon,80,bike
+Karur,Vengamedu,6,Evening,11,car
+Vengamedu,Karur,6,Morning,18,bike
+Karur,Veerarakiyam,18.5,Night,31,car
+Veerarakiyam,Karur,18.5,Afternoon,44,bike
+Karur,Ichipalayam,17.1,Morning,29,car
+Ichipalayam,Karur,17.1,Evening,41,bike
+Karur,Moolimangalam,19.1,Afternoon,33,car
+Moolimangalam,Karur,19.1,Morning,49,bike
+Karur,Kattalai,13.3,Evening,23,car
+Kattalai,Karur,13.3,Night,31,bike
+Karur,Kaniyalampatti,14.4,Morning,25,car
+Kaniyalampatti,Karur,14.4,Afternoon,37,bike
+Karur,Ponnagar,7.4,Evening,13,car
+Ponnagar,Karur,7.4,Morning,19,bike
+Karur,Maruthur,18.9,Afternoon,33,car
+Maruthur,Karur,18.9,Evening,47,bike
+Karur,Kodumudi,33.2,Night,54,car
+Kodumudi,Karur,33.2,Morning,82,bike
+Karur,Musiri Junction,27,Afternoon,45,car
+Musiri Junction,Karur,27,Evening,68,bike
+Karur,Rayanoor,6.2,Morning,12,car
+Rayanoor,Karur,6.2,Afternoon,17,bike
+Karur,Sengal,13.9,Evening,25,car
+Sengal,Karur,13.9,Morning,34,bike
+Karur,Velayuthampalayam,12.5,Night,22,car
+Velayuthampalayam,Karur,12.5,Afternoon,34,bike
+Karur,Pulikudi,9.7,Morning,18,car
+Pulikudi,Karur,9.7,Evening,26,bike
+Karur,Kallai,10.8,Afternoon,19,car
+Kallai,Karur,10.8,Morning,28,bike
+Karur,Thogamalai,22.5,Evening,38,car
+Thogamalai,Karur,22.5,Night,54,bike
+Karur,Mayiladumparai,24.6,Morning,42,car
+Mayiladumparai,Karur,24.6,Afternoon,61,bike
+Karur,Vellakovil Road,31.4,Evening,52,car
+Vellakovil Road,Karur,31.4,Morning,78,bike
+Karur,Panikkampatti,17.5,Afternoon,30,car
+Panikkampatti,Karur,17.5,Evening,42,bike
+Karur,Palani Road (Karur),14.9,Morning,26,car
+Palani Road (Karur),Karur,14.9,Afternoon,35,bike
+Thanthonimalai,Karur Railway Station,3.6,Morning,7,car
+Karur Railway Station,Thanthonimalai,3.6,Evening,10,bike
+Thanthonimalai,K.Paramathi,24.1,Afternoon,39,car
+K.Paramathi,Thanthonimalai,24.1,Night,60,bike
+Thanthonimalai,Paramathi,22,Morning,36,car
+Paramathi,Thanthonimalai,22,Evening,59,bike
+Thanthonimalai,Aravakurichi,27.4,Afternoon,46,car
+Aravakurichi,Thanthonimalai,27.4,Morning,69,bike
+Thanthonimalai,Pugalur,18.2,Evening,32,car
+Pugalur,Thanthonimalai,18.2,Night,44,bike
+Thanthonimalai,TNPL Pugalur,19.4,Morning,34,car
+TNPL Pugalur,Thanthonimalai,19.4,Afternoon,48,bike
+Thanthonimalai,Kulithalai,30.7,Evening,51,car
+Kulithalai,Thanthonimalai,30.7,Morning,77,bike
+Thanthonimalai,Krishnarayapuram,24.6,Afternoon,41,car
+Krishnarayapuram,Thanthonimalai,24.6,Evening,66,bike
+Thanthonimalai,Vangal,10.2,Morning,19,car
+Vangal,Thanthonimalai,10.2,Afternoon,28,bike
+Thanthonimalai,Noyyal,8.1,Evening,15,car
+Noyyal,Thanthonimalai,8.1,Night,22,bike
+Thanthonimalai,Pasupathipalayam,7.4,Morning,14,car
+Pasupathipalayam,Thanthonimalai,7.4,Afternoon,20,bike
+Thanthonimalai,Manmangalam,12.1,Evening,22,car
+Manmangalam,Thanthonimalai,12.1,Morning,33,bike
+Thanthonimalai,Velliyanai,21.1,Afternoon,35,car
+Velliyanai,Thanthonimalai,21.1,Evening,51,bike
+Thanthonimalai,Uppidamangalam,12.8,Morning,24,car
+Uppidamangalam,Thanthonimalai,12.8,Afternoon,35,bike
+Thanthonimalai,Chinnadharapuram,30.7,Evening,51,car
+Chinnadharapuram,Thanthonimalai,30.7,Night,77,bike
+Thanthonimalai,Mayanaur,19.8,Morning,33,car
+Mayanaur,Thanthonimalai,19.8,Afternoon,48,bike
+Thanthonimalai,Lalapettai,15.4,Evening,27,car
+Lalapettai,Thanthonimalai,15.4,Night,40,bike
+Thanthonimalai,Palayam,13.6,Morning,24,car
+Palayam,Thanthonimalai,13.6,Afternoon,36,bike
+Thanthonimalai,Tharagampatti,36.2,Evening,60,car
+Tharagampatti,Thanthonimalai,36.2,Morning,92,bike
+Thanthonimalai,Vengamedu,8.5,Afternoon,16,car
+Vengamedu,Thanthonimalai,8.5,Evening,24,bike
+Thanthonimalai,Veerarakiyam,22,Morning,36,car
+Veerarakiyam,Thanthonimalai,22,Afternoon,53,bike
+Thanthonimalai,Ichipalayam,19,Evening,32,car
+Ichipalayam,Thanthonimalai,19,Night,46,bike
+Thanthonimalai,Moolimangalam,21.7,Morning,36,car
+Moolimangalam,Thanthonimalai,21.7,Afternoon,52,bike
+Thanthonimalai,Kattalai,14,Evening,25,car
+Kattalai,Thanthonimalai,14,Morning,35,bike
+Thanthonimalai,Kaniyalampatti,15.2,Afternoon,27,car
+Kaniyalampatti,Thanthonimalai,15.2,Evening,40,bike
+Thanthonimalai,Ponnagar,8.9,Morning,17,car
+Ponnagar,Thanthonimalai,8.9,Afternoon,25,bike
+Thanthonimalai,Maruthur,19.6,Evening,33,car
+Maruthur,Thanthonimalai,19.6,Night,48,bike
+Thanthonimalai,Kodumudi,34.8,Morning,58,car
+Kodumudi,Thanthonimalai,34.8,Afternoon,86,bike
+Thanthonimalai,Musiri Junction,29.1,Evening,48,car
+Musiri Junction,Thanthonimalai,29.1,Morning,73,bike
+Thanthonimalai,Rayanoor,7.5,Afternoon,14,car
+Rayanoor,Thanthonimalai,7.5,Evening,21,bike
+Thanthonimalai,Sengal,14.8,Morning,27,car
+Sengal,Thanthonimalai,14.8,Afternoon,38,bike
+Thanthonimalai,Velayuthampalayam,13,Evening,24,car
+Velayuthampalayam,Thanthonimalai,13,Morning,34,bike
+Thanthonimalai,Pulikudi,11,Afternoon,20,car
+Pulikudi,Thanthonimalai,11,Evening,29,bike
+Thanthonimalai,Kallai,12.3,Morning,22,car
+Kallai,Thanthonimalai,12.3,Afternoon,32,bike
+Thanthonimalai,Thogamalai,24.9,Evening,42,car
+Thogamalai,Thanthonimalai,24.9,Night,69,bike
+Thanthonimalai,Mayiladumparai,27.6,Morning,48,car
+Mayiladumparai,Thanthonimalai,27.6,Afternoon,77,bike
+Thanthonimalai,Vellakovil Road,34.4,Evening,58,car
+Vellakovil Road,Thanthonimalai,34.4,Morning,86,bike
+Thanthonimalai,Panikkampatti,19.9,Afternoon,34,car
+Panikkampatti,Thanthonimalai,19.9,Evening,48,bike
+Thanthonimalai,Palani Road (Karur),16.8,Morning,29,car
+Palani Road (Karur),Thanthonimalai,16.8,Afternoon,40,bike
+Karur Railway Station,K.Paramathi,23,Morning,35,car
+K.Paramathi,Karur Railway Station,23,Evening,55,bike
+Karur Railway Station,Paramathi,21,Afternoon,33,car
+Paramathi,Karur Railway Station,21,Night,53,bike
+Karur Railway Station,Aravakurichi,29.5,Morning,46,car
+Aravakurichi,Karur Railway Station,29.5,Afternoon,74,bike
+Karur Railway Station,Pugalur,17.2,Evening,28,car
+Pugalur,Karur Railway Station,17.2,Morning,41,bike
+Karur Railway Station,TNPL Pugalur,18.4,Afternoon,31,car
+TNPL Pugalur,Karur Railway Station,18.4,Evening,44,bike
+Karur Railway Station,Kulithalai,30.9,Morning,49,car
+Kulithalai,Karur Railway Station,30.9,Evening,77,bike
+Karur Railway Station,Krishnarayapuram,21.6,Afternoon,34,car
+Krishnarayapuram,Karur Railway Station,21.6,Morning,55,bike
+Karur Railway Station,Vangal,7.5,Evening,14,car
+Vangal,Karur Railway Station,7.5,Night,21,bike
+Karur Railway Station,Noyyal,5.9,Morning,12,car
+Noyyal,Karur Railway Station,5.9,Afternoon,16,bike
+Karur Railway Station,Pasupathipalayam,4.7,Evening,9,car
+Pasupathipalayam,Karur Railway Station,4.7,Morning,13,bike
+Karur Railway Station,Manmangalam,11,Afternoon,21,car
+Manmangalam,Karur Railway Station,11,Evening,31,bike
+Karur Railway Station,Velliyanai,18.7,Morning,31,car
+Velliyanai,Karur Railway Station,18.7,Afternoon,45,bike
+Karur Railway Station,Uppidamangalam,12.5,Evening,24,car
+Uppidamangalam,Karur Railway Station,12.5,Morning,33,bike
+Karur Railway Station,Chinnadharapuram,29.8,Afternoon,48,car
+Chinnadharapuram,Karur Railway Station,29.8,Evening,73,bike
+Karur Railway Station,Mayanaur,22.5,Morning,37,car
+Mayanaur,Karur Railway Station,22.5,Afternoon,53,bike
+Karur Railway Station,Lalapettai,18.1,Evening,30,car
+Lalapettai,Karur Railway Station,18.1,Morning,43,bike
+Karur Railway Station,Palayam,17,Afternoon,28,car
+Palayam,Karur Railway Station,17,Evening,39,bike
+Karur Railway Station,Tharagampatti,35.6,Morning,58,car
+Tharagampatti,Karur Railway Station,35.6,Afternoon,96,bike
+Karur Railway Station,Vengamedu,7.2,Evening,13,car
+Vengamedu,Karur Railway Station,7.2,Morning,20,bike
+Karur Railway Station,Veerarakiyam,19.7,Afternoon,33,car
+Veerarakiyam,Karur Railway Station,19.7,Evening,49,bike
+Karur Railway Station,Ichipalayam,18.5,Morning,31,car
+Ichipalayam,Karur Railway Station,18.5,Afternoon,46,bike
+Karur Railway Station,Moolimangalam,20.3,Evening,35,car
+Moolimangalam,Karur Railway Station,20.3,Morning,54,bike
+Karur Railway Station,Kattalai,14.2,Afternoon,24,car
+Kattalai,Karur Railway Station,14.2,Evening,33,bike
+Karur Railway Station,Kaniyalampatti,15.6,Morning,27,car
+Kaniyalampatti,Karur Railway Station,15.6,Afternoon,39,bike
+Karur Railway Station,Ponnagar,9.1,Evening,17,car
+Ponnagar,Karur Railway Station,9.1,Morning,25,bike
+Karur Railway Station,Maruthur,20,Afternoon,34,car
+Maruthur,Karur Railway Station,20,Evening,50,bike
+Karur Railway Station,Kodumudi,34.9,Morning,57,car
+Kodumudi,Karur Railway Station,34.9,Afternoon,95,bike
+Karur Railway Station,Musiri Junction,28.8,Evening,48,car
+Musiri Junction,Karur Railway Station,28.8,Morning,72,bike
+Karur Railway Station,Rayanoor,7,Afternoon,13,car
+Rayanoor,Karur Railway Station,7,Evening,19,bike
+Karur Railway Station,Sengal,15.4,Morning,27,car
+Sengal,Karur Railway Station,15.4,Afternoon,38,bike
+Karur Railway Station,Velayuthampalayam,13.5,Evening,24,car
+Velayuthampalayam,Karur Railway Station,13.5,Morning,36,bike
+Karur Railway Station,Pulikudi,11.4,Afternoon,22,car
+Pulikudi,Karur Railway Station,11.4,Evening,31,bike
+Karur Railway Station,Kallai,12.6,Morning,23,car
+Kallai,Karur Railway Station,12.6,Afternoon,33,bike
+Karur Railway Station,Thogamalai,25.8,Evening,44,car
+Thogamalai,Karur Railway Station,25.8,Morning,68,bike
+Karur Railway Station,Mayiladumparai,28.6,Afternoon,49,car
+Mayiladumparai,Karur Railway Station,28.6,Evening,73,bike
+Karur Railway Station,Vellakovil Road,35.4,Morning,58,car
+Vellakovil Road,Karur Railway Station,35.4,Afternoon,95,bike
+Karur Railway Station,Panikkampatti,20.2,Evening,35,car
+Panikkampatti,Karur Railway Station,20.2,Morning,48,bike
+Karur Railway Station,Palani Road (Karur),17.1,Afternoon,30,car
+Palani Road (Karur),Karur Railway Station,17.1,Evening,41,bike
+Inam Karur,Paramathi,19.9,Morning,33,car
+Paramathi,Inam Karur,19.9,Afternoon,49,bike
+Inam Karur,Aravakurichi,25.4,Evening,42,car
+Aravakurichi,Inam Karur,25.4,Night,69,bike
+Inam Karur,Pugalur,13.8,Morning,24,car
+Pugalur,Inam Karur,13.8,Afternoon,33,bike
+Inam Karur,Kulithalai,28,Evening,46,car
+Kulithalai,Inam Karur,28,Morning,70,bike
+Inam Karur,Krishnarayapuram,21.7,Afternoon,36,car
+Krishnarayapuram,Inam Karur,21.7,Evening,56,bike
+Inam Karur,Vangal,7.6,Morning,14,car
+Vangal,Inam Karur,7.6,Afternoon,20,bike
+Inam Karur,Noyyal,5.8,Evening,11,car
+Noyyal,Inam Karur,5.8,Night,17,bike
+Inam Karur,Pasupathipalayam,4.9,Morning,9,car
+Pasupathipalayam,Inam Karur,4.9,Afternoon,13,bike
+Inam Karur,Manmangalam,8.1,Evening,15,car
+Manmangalam,Inam Karur,8.1,Morning,22,bike
+Inam Karur,Velliyanai,18.2,Afternoon,32,car
+Velliyanai,Inam Karur,18.2,Evening,46,bike
+Inam Karur,Uppidamangalam,10.5,Morning,19,car
+Uppidamangalam,Inam Karur,10.5,Afternoon,28,bike
+Inam Karur,Chinnadharapuram,27.1,Evening,45,car
+Chinnadharapuram,Inam Karur,27.1,Night,69,bike
+Inam Karur,Mayanaur,20.1,Morning,34,car
+Mayanaur,Inam Karur,20.1,Afternoon,49,bike
+Inam Karur,Lalapettai,15.8,Evening,27,car
+Lalapettai,Inam Karur,15.8,Morning,40,bike
+Inam Karur,Palayam,14.6,Afternoon,26,car
+Palayam,Inam Karur,14.6,Evening,36,bike
+Inam Karur,Tharagampatti,33.7,Morning,56,car
+Tharagampatti,Inam Karur,33.7,Afternoon,92,bike
+Inam Karur,Vengamedu,6.8,Evening,13,car
+Vengamedu,Inam Karur,6.8,Morning,19,bike
+Inam Karur,Veerarakiyam,19.9,Afternoon,35,car
+Veerarakiyam,Inam Karur,19.9,Evening,51,bike
+Inam Karur,Ichipalayam,17.7,Morning,31,car
+Ichipalayam,Inam Karur,17.7,Afternoon,44,bike
+Inam Karur,Moolimangalam,18.9,Evening,33,car
+Moolimangalam,Inam Karur,18.9,Morning,51,bike
+Inam Karur,Kattalai,12.6,Afternoon,22,car
+Kattalai,Inam Karur,12.6,Evening,31,bike
+Inam Karur,Kaniyalampatti,13.7,Morning,25,car
+Kaniyalampatti,Inam Karur,13.7,Afternoon,37,bike
+Inam Karur,Ponnagar,6.9,Evening,13,car
+Ponnagar,Inam Karur,6.9,Morning,19,bike
+Inam Karur,Maruthur,17.8,Afternoon,31,car
+Maruthur,Inam Karur,17.8,Evening,46,bike
+Inam Karur,Kodumudi,32.1,Morning,54,car
+Kodumudi,Inam Karur,32.1,Afternoon,82,bike
+Inam Karur,Musiri Junction,25.6,Evening,43,car
+Musiri Junction,Inam Karur,25.6,Morning,66,bike
+Inam Karur,Rayanoor,6.9,Afternoon,13,car
+Rayanoor,Inam Karur,6.9,Evening,18,bike
+Inam Karur,Sengal,14.1,Morning,26,car
+Sengal,Inam Karur,14.1,Afternoon,36,bike
+Inam Karur,Velayuthampalayam,12.4,Evening,22,car
+Velayuthampalayam,Inam Karur,12.4,Morning,33,bike
+Inam Karur,Pulikudi,10.9,Afternoon,20,car
+Pulikudi,Inam Karur,10.9,Evening,29,bike
+Inam Karur,Kallai,11.8,Morning,22,car
+Kallai,Inam Karur,11.8,Afternoon,31,bike
+Inam Karur,Thogamalai,23.6,Evening,40,car
+Thogamalai,Inam Karur,23.6,Morning,64,bike
+Inam Karur,Mayiladumparai,26.1,Afternoon,45,car
+Mayiladumparai,Inam Karur,26.1,Evening,68,bike
+Inam Karur,Vellakovil Road,32.9,Morning,54,car
+Vellakovil Road,Inam Karur,32.9,Afternoon,87,bike
+Inam Karur,Panikkampatti,18.2,Evening,31,car
+Panikkampatti,Inam Karur,18.2,Morning,44,bike
+Inam Karur,Palani Road (Karur),15.3,Afternoon,27,car
+Palani Road (Karur),Inam Karur,15.3,Evening,37,bike
+K.Paramathi,Paramathi,5.2,Morning,11,car
+Paramathi,K.Paramathi,5.2,Afternoon,14,bike
+K.Paramathi,Aravakurichi,14.6,Evening,26,car
+Aravakurichi,K.Paramathi,14.6,Night,35,bike
+K.Paramathi,Pugalur,9.9,Morning,20,car
+Pugalur,K.Paramathi,9.9,Afternoon,29,bike
+K.Paramathi,TNPL Pugalur,10.8,Evening,22,car
+TNPL Pugalur,K.Paramathi,10.8,Morning,31,bike
+K.Paramathi,Kulithalai,12.7,Afternoon,24,car
+Kulithalai,K.Paramathi,12.7,Evening,36,bike
+K.Paramathi,Krishnarayapuram,11.9,Morning,21,car
+Krishnarayapuram,K.Paramathi,11.9,Afternoon,34,bike
+K.Paramathi,Vangal,7.5,Evening,15,car
+Vangal,K.Paramathi,7.5,Morning,20,bike
+K.Paramathi,Noyyal,9.1,Afternoon,18,car
+Noyyal,K.Paramathi,9.1,Evening,26,bike
+K.Paramathi,Pasupathipalayam,8,Morning,16,car
+Pasupathipalayam,K.Paramathi,8,Afternoon,22,bike
+K.Paramathi,Manmangalam,10.4,Evening,19,car
+Manmangalam,K.Paramathi,10.4,Morning,29,bike
+K.Paramathi,Velliyanai,5.8,Afternoon,11,car
+Velliyanai,K.Paramathi,5.8,Evening,16,bike
+K.Paramathi,Uppidamangalam,7.9,Morning,15,car
+Uppidamangalam,K.Paramathi,7.9,Afternoon,22,bike
+K.Paramathi,Chinnadharapuram,15.5,Evening,28,car
+Chinnadharapuram,K.Paramathi,15.5,Morning,43,bike
+K.Paramathi,Mayanaur,6.6,Afternoon,13,car
+Mayanaur,K.Paramathi,6.6,Evening,19,bike
+K.Paramathi,Lalapettai,11.2,Morning,21,car
+Lalapettai,K.Paramathi,11.2,Afternoon,33,bike
+K.Paramathi,Palayam,10,Evening,18,car
+Palayam,K.Paramathi,10,Morning,28,bike
+K.Paramathi,Tharagampatti,26.4,Afternoon,44,car
+Tharagampatti,K.Paramathi,26.4,Evening,73,bike
+K.Paramathi,Vengamedu,6.9,Morning,13,car
+Vengamedu,K.Paramathi,6.9,Afternoon,19,bike
+K.Paramathi,Veerarakiyam,13.7,Evening,25,car
+Veerarakiyam,K.Paramathi,13.7,Morning,38,bike
+K.Paramathi,Ichipalayam,12.4,Afternoon,23,car
+Ichipalayam,K.Paramathi,12.4,Evening,34,bike
+K.Paramathi,Moolimangalam,11.7,Morning,22,car
+Moolimangalam,K.Paramathi,11.7,Afternoon,32,bike
+K.Paramathi,Kattalai,9.3,Evening,17,car
+Kattalai,K.Paramathi,9.3,Morning,25,bike
+K.Paramathi,Kaniyalampatti,8.8,Afternoon,16,car
+Kaniyalampatti,K.Paramathi,8.8,Evening,24,bike
+K.Paramathi,Ponnagar,6.1,Morning,12,car
+Ponnagar,K.Paramathi,6.1,Afternoon,17,bike
+K.Paramathi,Maruthur,12,Evening,22,car
+Maruthur,K.Paramathi,12,Morning,34,bike
+K.Paramathi,Kodumudi,28,Afternoon,46,car
+Kodumudi,K.Paramathi,28,Evening,81,bike
+K.Paramathi,Musiri Junction,22.9,Morning,38,car
+Musiri Junction,K.Paramathi,22.9,Afternoon,63,bike
+K.Paramathi,Rayanoor,6.5,Evening,12,car
+Rayanoor,K.Paramathi,6.5,Morning,18,bike
+K.Paramathi,Sengal,9.8,Afternoon,18,car
+Sengal,K.Paramathi,9.8,Evening,26,bike
+K.Paramathi,Velayuthampalayam,7.2,Morning,14,car
+Velayuthampalayam,K.Paramathi,7.2,Afternoon,20,bike
+K.Paramathi,Pulikudi,9.6,Evening,18,car
+Pulikudi,K.Paramathi,9.6,Morning,27,bike
+K.Paramathi,Kallai,8.5,Afternoon,15,car
+Kallai,K.Paramathi,8.5,Evening,23,bike
+K.Paramathi,Thogamalai,16.9,Morning,30,car
+Thogamalai,K.Paramathi,16.9,Afternoon,49,bike
+K.Paramathi,Mayiladumparai,20.4,Evening,36,car
+Mayiladumparai,K.Paramathi,20.4,Morning,56,bike
+K.Paramathi,Vellakovil Road,27.9,Afternoon,50,car
+Vellakovil Road,K.Paramathi,27.9,Evening,86,bike
+K.Paramathi,Panikkampatti,13.8,Morning,26,car
+Panikkampatti,K.Paramathi,13.8,Afternoon,37,bike
+K.Paramathi,Palani Road (Karur),11.2,Evening,21,car
+Palani Road (Karur),K.Paramathi,11.2,Morning,30,bike

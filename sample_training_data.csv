@@ -1,0 +1,11 @@
+pickup_place_name,drop_place_name,pickup_latitude,pickup_longitude,drop_latitude,drop_longitude,distance_km,time_of_day,trip_duration_minutes
+Times Square,Empire State Building,40.7580,-73.9855,40.7484,-73.9857,1.2,Morning,8
+Central Park,Brooklyn Bridge,40.7812,-73.9665,40.7061,-73.9969,9.5,Afternoon,25
+Union Station,City Hall,34.0560,-118.2340,34.0530,-118.2440,1.8,Evening,12
+Santa Monica Pier,Hollywood Boulevard,34.0080,-118.4960,34.0920,-118.3280,18.7,Night,35
+Golden Gate Park,Fisherman's Wharf,37.7700,-122.4470,37.8020,-122.4080,5.2,Morning,18
+Alamo Square,Lombard Street,37.7950,-122.4240,37.8010,-122.4250,1.1,Afternoon,7
+Millennium Park,Willis Tower,41.8820,-87.6230,41.8780,-87.6360,1.6,Evening,10
+Navy Pier,Art Institute,41.8920,-87.6040,41.8780,-87.6210,2.8,Night,15
+French Quarter,Bourbon Street,29.9580,-90.0640,29.9550,-90.0690,0.7,Morning,5
+Garden District,Superdome,29.9360,-90.0740,29.9510,-90.0810,2.3,Afternoon,14
